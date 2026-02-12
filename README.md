@@ -97,7 +97,7 @@ export FLASK_APP=app.py
 flask run
 ```
 
-5. Open  in your browser
+5. Open https://kisan-yojan-1.onrender.com/  in your browser
 
 ## 🌐 Deployment
 
