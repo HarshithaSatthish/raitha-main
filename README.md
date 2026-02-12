@@ -97,7 +97,7 @@ export FLASK_APP=app.py
 flask run
 ```
 
-5. Open http://127.0.0.1:5000 in your browser
+5. Open  in your browser
 
 ## 🌐 Deployment
 
